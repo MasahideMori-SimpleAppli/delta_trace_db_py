@@ -1,5 +1,9 @@
 # delta-trace-db
 
+> **このリポジトリは移転しました。** 0.12.0 からは、Python版も Dart版と同じリポジトリで開発しています:
+> [delta_trace_db/python](https://github.com/MasahideMori-SimpleAppli/delta_trace_db/tree/main/python)。不具合の報告や要望もそちらへお願いします。
+> このリポジトリの内容は 0.11.4 のものです。
+
 日本語版の解説です。
 
 ## 概要
